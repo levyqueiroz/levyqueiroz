@@ -1,6 +1,7 @@
 # 👩🏻‍💻 André Levy
 
 **`Desenvolvedor Front-End`**
+
 Olá, me chamo André Levy, tenho 17 anos e sou natural de Fortaleza-CE. Estou no último ano do ensino médio da EEEP Professor César Campelo, com o curso técnico em Desenvolvimento de Sistemas. Atualmente estou buscando aprimorar meus conhecimentos na área do Front-End aprendendo novas tecnologias.
 
 ---
