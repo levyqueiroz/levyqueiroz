@@ -18,6 +18,7 @@ Olá, me chamo André Levy, tenho 17 anos e sou natural de Fortaleza-CE. Estou n
   </a>
 </div>
 
+---
 
 ### 🤖 Linguagens e Tecnologias
 
