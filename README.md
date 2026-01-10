@@ -6,6 +6,19 @@ Olá, me chamo André Levy, tenho 17 anos e sou natural de Fortaleza-CE. Estou n
 
 ---
 
+<div align="left">
+  <a href="www.linkedin.com/in/andré-levy085" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  </a>
+  <a href="https://www.instagram.com/queiroz.csc/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
+  </a>
+  <a href="https://wa.me/<+5585992379396>" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
+  </a>
+</div>
+
+
 ### 🤖 Linguagens e Tecnologias
 
 <img 
